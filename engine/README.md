@@ -46,5 +46,6 @@ that hold it directly.
   `post_ids.u32`, `post_off.i64`, `lc_cluster.i32`, `lc_count.i32`,
   `lc_ptr.i64`.
 
-The clustering stage itself (label-concentrating partitioning) is a separate
-script and is not included in this directory.
+`DATA/` is produced by `scripts/prepare_dataset.py`, the query files by
+`scripts/make_queries_gt.py`, and `CLUSTERS/` by the clustering stage
+`scripts/lc_kmeans_sets.py`; see the top-level README for the full pipeline.

@@ -13,3 +13,21 @@ Makefile
 *.dll
 *.langer
 .DS_Store
+
+# datasets, indexes, query files and results (never commit)
+lanc2027/
+*.fbin
+*.u8bin
+*.ibin
+*.csr
+*.spmat
+*.npy
+*.npz
+*.f32
+*.i32
+*.i64
+*.u32
+*.jsonl
+
+# engine binary built in engine/
+engine/langer
