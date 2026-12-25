@@ -5,8 +5,6 @@ paper. It builds the label-aware navigation graphs over a given clustering and
 runs filtered queries. The multi-label results were measured with
 `--msr_mode route --msr_esc 1`.
 
-This directory is separate from the CPU reference implementation in `src/`,
-`include/`, `examples/` and `tests/`, which is unchanged.
 
 ## Requirements
 
